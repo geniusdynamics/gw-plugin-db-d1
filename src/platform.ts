@@ -1,5 +1,5 @@
 import { drizzle } from "drizzle-orm/d1";
-import { defineD1Connector } from "@mailflare/plugin-sdk/platform";
+import { defineD1Connector } from "@genius/workspace-plugin-sdk/platform";
 
 /**
  * The cookie carrying the D1 read-session bookmark between requests. Each response stores the newest bookmark so

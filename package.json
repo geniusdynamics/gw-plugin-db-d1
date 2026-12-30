@@ -19,7 +19,7 @@
 		"repository": "coworkinc/plugin-db-d1"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"drizzle-orm": "^0.45.2"
 	},
 	"license": "MIT"
